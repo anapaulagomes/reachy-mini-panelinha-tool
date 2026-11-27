@@ -1,0 +1,30 @@
+[project]
+name = "reachy-mini-panelinha-tool"
+version = "0.1.0"
+description = "Gradio MCP Space that searches Panelinha and returns recipes for Reachy Mini."
+requires-python = ">=3.12"
+dependencies = [
+  "gradio[mcp]==6.20.0",
+  "httpx>=0.28,<1",
+  "beautifulsoup4>=4.12",
+]
+
+[dependency-groups]
+dev = [
+  "pytest",
+  "pytest-asyncio",
+  "respx",
+  "ruff",
+]
+
+[tool.uv]
+package = false
+
+[tool.pytest.ini_options]
+asyncio_mode = "auto"
+asyncio_default_fixture_loop_scope = "function"
+testpaths = ["tests"]
+pythonpath = ["."]
+
+[tool.ruff]
+line-length = 119

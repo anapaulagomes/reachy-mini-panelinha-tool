@@ -1,0 +1,54 @@
+{
+  "_source": "Shaped on real Serper /search captures of 2026-11-25 (queries 'site:panelinha.com.br arroz branco soltinho' and 'site:panelinha.com.br pulled pork cogumelo'): envelope keys, hit keys, title and displayedLink format. Titles and links are real Panelinha pages. Entry 2 (www duplicate with a query string) was added to exercise dedup; entries 4 (blog post) and 5 (category page) are real non-recipe hits of those captures.",
+  "searchParameters": {
+    "q": "site:panelinha.com.br receitas",
+    "type": "search",
+    "num": 10,
+    "engine": "google"
+  },
+  "organic": [
+    {
+      "title": "Lasanha à bolonhesa",
+      "link": "https://panelinha.com.br/receita/lasanha-a-bolonhesa",
+      "displayedLink": "https://panelinha.com.br › receita › lasanha-a-bolonhesa",
+      "snippet": "Lasanha à bolonhesa é um clássico que todo mundo ama. O bacana dessa receita é que o molho pode ser feito com antecedência...",
+      "position": 1
+    },
+    {
+      "title": "Lasanha à bolonhesa",
+      "link": "https://www.panelinha.com.br/receita/lasanha-a-bolonhesa/?utm_source=google",
+      "displayedLink": "https://www.panelinha.com.br › receita › lasanha-a-bolonhesa",
+      "snippet": "Lasanha à bolonhesa é um clássico que todo mundo ama.",
+      "position": 2
+    },
+    {
+      "title": "Arroz branco soltinho (8 porções)",
+      "link": "https://panelinha.com.br/receita/arroz-branco-soltinho",
+      "displayedLink": "https://panelinha.com.br › receita › arroz-branco-soltinho",
+      "snippet": "Aqui você confere todos os truques para fazer aquele arroz bem soltinho!",
+      "position": 3
+    },
+    {
+      "title": "Cozinha Prática: tem arroz soltinho na panela!",
+      "link": "https://panelinha.com.br/blog/ritalobo/post/cozinha-pratica-tem-arroz-soltinho-na-panela",
+      "displayedLink": "https://panelinha.com.br › blog › ritalobo › post › cozinha-pratica-te...",
+      "snippet": "Post do blog da Rita Lobo.",
+      "position": 4
+    },
+    {
+      "title": "Categoria: Pratos principais - Página 53",
+      "link": "https://panelinha.com.br/categoria/pratos-principais/pagina/53",
+      "displayedLink": "https://panelinha.com.br › categoria › pratos-principais › pagina",
+      "snippet": "Receitas de pratos principais do Panelinha.",
+      "position": 5
+    },
+    {
+      "title": "Bolo de cenoura com cobertura de chocolate",
+      "link": "https://panelinha.com.br/receita/bolo-de-cenoura-com-cobertura-de-chocolate",
+      "displayedLink": "https://panelinha.com.br › receita › bolo-de-cenoura-com-cobertura...",
+      "snippet": "Se um bolo de cenoura com massa fofinha e cobertura de chocolate craquelada é o seu sonho...",
+      "position": 6
+    }
+  ],
+  "credits": 1
+}
