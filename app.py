@@ -42,26 +42,28 @@ with gr.Blocks(title="Reachy Mini Panelinha Tool") as demo:
         search_button = gr.Button("Search", variant="primary")
         search_output = gr.JSON(label="Candidates")
         search_button.click(
-            search_recipes, inputs=[query, max_results], outputs=search_output, api_name=False, queue=False
+            search_recipes, inputs=[query, max_results], outputs=search_output, api_name=False, queue=True
         )
     with gr.Tab("Recipe"):
         url = gr.Textbox(label="Recipe url or slug", placeholder="arroz-branco-soltinho")
         recipe_button = gr.Button("Fetch", variant="primary")
         recipe_output = gr.JSON(label="Recipe")
-        recipe_button.click(get_recipe, inputs=url, outputs=recipe_output, api_name=False, queue=False)
+        recipe_button.click(get_recipe, inputs=url, outputs=recipe_output, api_name=False, queue=True)
 
+    # queue=True keeps MCP tool calls on the queued HTTP loopback; the queue=False
+    # fast path hands Gradio a raw request that the ZeroGPU gradio patch cannot read.
     gr.api(
         search_recipes,
         api_name="search_recipes",
         api_description=SEARCH_RECIPES_DESCRIPTION,
-        queue=False,
+        queue=True,
         concurrency_limit=None,
     )
     gr.api(
         get_recipe,
         api_name="get_recipe",
         api_description=GET_RECIPE_DESCRIPTION,
-        queue=False,
+        queue=True,
         concurrency_limit=None,
     )
 
