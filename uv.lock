@@ -1372,6 +1372,7 @@ dependencies = [
     { name = "beautifulsoup4" },
     { name = "gradio", extra = ["mcp"] },
     { name = "httpx" },
+    { name = "spaces" },
 ]
 
 [package.dev-dependencies]
@@ -1387,6 +1388,7 @@ requires-dist = [
     { name = "beautifulsoup4", specifier = ">=4.12" },
     { name = "gradio", extras = ["mcp"], specifier = "==6.20.0" },
     { name = "httpx", specifier = ">=0.28,<1" },
+    { name = "spaces", specifier = ">=0.53,<1" },
 ]
 
 [package.metadata.requires-dev]
@@ -1606,6 +1608,21 @@ source = { registry = "https://pypi.org/simple" }
 sdist = { url = "https://files.pythonhosted.org/packages/82/77/d59ca6aa338bdd8d880234d15b7c466cb176e44502899a9df81ba2e13cd0/soupsieve-4.1.3.tar.gz", hash = "sha256:13f70186c8f40bf8d0ff7bbab09a18fb149600b465269207b5e5b588f55fda08", size = 181564, upload-time = "2026-11-20T12:58:27.613Z" }
 wheels = [
     { url = "https://files.pythonhosted.org/packages/f6/f7/be207468cac6ad79389f36cf1fce4f2836960df91659979ec486c727bb2e/soupsieve-4.1.3-py3-none-any.whl", hash = "sha256:7a390d1a57d1ab7bb228531e9b8a750a5ebf87db774e0ef6faeeac057d22a5bf", size = 59792, upload-time = "2026-11-20T12:58:26.459Z" },
+]
+
+[[package]]
+name = "spaces"
+version = "0.53.0"
+source = { registry = "https://pypi.org/simple" }
+dependencies = [
+    { name = "httpx" },
+    { name = "packaging" },
+    { name = "pydantic" },
+    { name = "typing-extensions" },
+]
+sdist = { url = "https://files.pythonhosted.org/packages/55/30/4495a8bfcb57983cea6565bc8ffe56aea85ba124cd428e77ce9f75887adf/spaces-0.53.0.tar.gz", hash = "sha256:ab2b2ef2e680284d726a92f5f177bf1314e960dd06a75b91571129f889aa38b6", size = 94807, upload-time = "2026-11-20T12:17:02.194Z" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/4b/6f/a89f80e78c033b01f10f887f8ea70a8659d2de977e3a82da2a8dd45deb4b/spaces-0.53.0-py3-none-any.whl", hash = "sha256:8c0b91002ba0e1d8cbd4031fcc6b258654d828200282ea451fc108e004ee8ac2", size = 120788, upload-time = "2026-11-20T12:17:03.359Z" },
 ]
 
 [[package]]

@@ -1,8 +1,21 @@
 """Gradio MCP app for the Reachy Mini Panelinha tool Space."""
 
 import gradio as gr
+import spaces
 
 from recipe_tools import DEFAULT_RESULTS, MAX_RESULTS, get_recipe, search_recipes
+
+
+@spaces.GPU
+def _zerogpu_declaration() -> None:
+    """Mark the Space as ZeroGPU-compatible for the Hugging Face runner.
+
+    This Space does no GPU work, but a free Hugging Face account can only host
+    ZeroGPU Spaces, and the runner refuses to start a ZeroGPU Space that never
+    references ``@spaces.GPU``. The decorator is effect-free outside ZeroGPU
+    and this function is never called, so no GPU is ever acquired.
+    """
+
 
 SEARCH_RECIPES_DESCRIPTION = (
     "Search Panelinha (Rita Lobo's Brazilian recipe site) and return up to max_results recipe candidates with "
